@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>OrbitLab 2</string>
+<key>CFBundleExecutable</key><string>OrbitLab</string>
+<key>CFBundleIdentifier</key><string>local.orbitlab.simulator.v2</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
